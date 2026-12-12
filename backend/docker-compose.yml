@@ -1,0 +1,16 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: jansahay-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: jansahay
+      POSTGRES_PASSWORD: jansahay_dev_password
+      POSTGRES_DB: jansahay
+    ports:
+      - "5433:5432"
+    volumes:
+      - jansahay_pgdata:/var/lib/postgresql/data
+
+volumes:
+  jansahay_pgdata:
