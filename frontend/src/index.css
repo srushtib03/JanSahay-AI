@@ -1,0 +1,30 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-serif: "Newsreader", "Noto Sans Devanagari", Georgia, serif;
+
+  --color-canvas: #F7F5F0;
+  --color-surface: #FFFFFF;
+  --color-subtle: #EFECE5;
+  --color-border: #E5E0D5;
+  --color-ink: #1F1E1C;
+  --color-muted: #6E6A63;
+  --color-accent: #B8532F;
+  --color-accent-hover: #9C4324;
+  --color-accent-soft: #FBF1EC;
+  --color-sage: #2A5C45;
+  --color-sage-soft: #EDF5F0;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
